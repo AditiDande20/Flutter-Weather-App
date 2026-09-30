@@ -1,0 +1,50 @@
+com.example.weather_app-jetified-core-1.0.0-0 /Users/aditidande/.gradle/caches/transforms-4/009221252e1df72c5d2cf3a55477d24f/transformed/jetified-core-1.0.0/res
+com.example.weather_app-jetified-tracing-1.2.0-1 /Users/aditidande/.gradle/caches/transforms-4/0687038f8a4587d7913a619032dd1d11/transformed/jetified-tracing-1.2.0/res
+com.example.weather_app-preference-1.2.1-2 /Users/aditidande/.gradle/caches/transforms-4/09848565507a548e9f658a02222d9484/transformed/preference-1.2.1/res
+com.example.weather_app-jetified-lifecycle-viewmodel-savedstate-2.7.0-3 /Users/aditidande/.gradle/caches/transforms-4/0b5f4d144a718924a37a0c76c01edfa7/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.example.weather_app-jetified-annotation-experimental-1.4.1-4 /Users/aditidande/.gradle/caches/transforms-4/0d444f907f19d0232d703b42aa822870/transformed/jetified-annotation-experimental-1.4.1/res
+com.example.weather_app-jetified-fragment-ktx-1.7.1-5 /Users/aditidande/.gradle/caches/transforms-4/0fb2d9afd7779b5981cb1d039d6c46f5/transformed/jetified-fragment-ktx-1.7.1/res
+com.example.weather_app-jetified-window-1.2.0-6 /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/res
+com.example.weather_app-lifecycle-runtime-2.7.0-7 /Users/aditidande/.gradle/caches/transforms-4/17a2659aaea0f890734fa185f3454728/transformed/lifecycle-runtime-2.7.0/res
+com.example.weather_app-jetified-core-ktx-1.16.0-8 /Users/aditidande/.gradle/caches/transforms-4/297db3c3c6e4a38953d4cb46c313f8e2/transformed/jetified-core-ktx-1.16.0/res
+com.example.weather_app-coordinatorlayout-1.0.0-9 /Users/aditidande/.gradle/caches/transforms-4/2c2f3bce6b84e0868dd4cb651e717f4e/transformed/coordinatorlayout-1.0.0/res
+com.example.weather_app-jetified-datastore-preferences-release-10 /Users/aditidande/.gradle/caches/transforms-4/2de594ace5917d8b33a6380c633df5a2/transformed/jetified-datastore-preferences-release/res
+com.example.weather_app-slidingpanelayout-1.2.0-11 /Users/aditidande/.gradle/caches/transforms-4/4278437df6857d729e2b259762d7bcbe/transformed/slidingpanelayout-1.2.0/res
+com.example.weather_app-recyclerview-1.0.0-12 /Users/aditidande/.gradle/caches/transforms-4/42e01164fc839d147a9846f940455edc/transformed/recyclerview-1.0.0/res
+com.example.weather_app-jetified-profileinstaller-1.3.1-13 /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/res
+com.example.weather_app-lifecycle-livedata-2.7.0-14 /Users/aditidande/.gradle/caches/transforms-4/4b97370bba847fcfc911e95d4dbf6a12/transformed/lifecycle-livedata-2.7.0/res
+com.example.weather_app-jetified-play-services-base-18.3.0-15 /Users/aditidande/.gradle/caches/transforms-4/4eb25887692b952f3f04312e279f5d8c/transformed/jetified-play-services-base-18.3.0/res
+com.example.weather_app-jetified-startup-runtime-1.1.1-16 /Users/aditidande/.gradle/caches/transforms-4/5db5cb60ed8f732e5b3a8ea9072b291e/transformed/jetified-startup-runtime-1.1.1/res
+com.example.weather_app-jetified-core-viewtree-1.0.0-17 /Users/aditidande/.gradle/caches/transforms-4/5efb80905b2a01cb3711e42be3cc26ea/transformed/jetified-core-viewtree-1.0.0/res
+com.example.weather_app-jetified-lifecycle-viewmodel-ktx-2.7.0-18 /Users/aditidande/.gradle/caches/transforms-4/66de0a33d9ab2bbf6d32ee6746060414/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/res
+com.example.weather_app-appcompat-1.1.0-19 /Users/aditidande/.gradle/caches/transforms-4/69b58608e672052561095b0b6191dfae/transformed/appcompat-1.1.0/res
+com.example.weather_app-jetified-savedstate-ktx-1.2.1-20 /Users/aditidande/.gradle/caches/transforms-4/6bd537ca84b48a0d8ecfe6d92574d09f/transformed/jetified-savedstate-ktx-1.2.1/res
+com.example.weather_app-jetified-savedstate-1.2.1-21 /Users/aditidande/.gradle/caches/transforms-4/6c23c969ae4feec104a4c0af9c4e5e74/transformed/jetified-savedstate-1.2.1/res
+com.example.weather_app-jetified-lifecycle-runtime-ktx-2.7.0-22 /Users/aditidande/.gradle/caches/transforms-4/6e2412b6dc79647e69beac7b524ca32b/transformed/jetified-lifecycle-runtime-ktx-2.7.0/res
+com.example.weather_app-fragment-1.7.1-23 /Users/aditidande/.gradle/caches/transforms-4/6fddd9d9720a02f321f501147754bfed/transformed/fragment-1.7.1/res
+com.example.weather_app-jetified-activity-1.8.1-24 /Users/aditidande/.gradle/caches/transforms-4/786e784d7bc0c5022f09ed98341ec980/transformed/jetified-activity-1.8.1/res
+com.example.weather_app-jetified-datastore-release-25 /Users/aditidande/.gradle/caches/transforms-4/93f71c781322073b56b5b1ae4e408718/transformed/jetified-datastore-release/res
+com.example.weather_app-lifecycle-viewmodel-2.7.0-26 /Users/aditidande/.gradle/caches/transforms-4/a28a7fe804efd7a32dcb1544fd8e7526/transformed/lifecycle-viewmodel-2.7.0/res
+com.example.weather_app-jetified-play-services-basement-18.3.0-27 /Users/aditidande/.gradle/caches/transforms-4/b8c26e87aca559dbcc0acb99ca58d2bc/transformed/jetified-play-services-basement-18.3.0/res
+com.example.weather_app-transition-1.4.1-28 /Users/aditidande/.gradle/caches/transforms-4/b9160927c2b90ef52e33bda98dc4dda6/transformed/transition-1.4.1/res
+com.example.weather_app-jetified-datastore-preferences-core-release-29 /Users/aditidande/.gradle/caches/transforms-4/c7d26ec159942735fc2bcef8b6eb5b52/transformed/jetified-datastore-preferences-core-release/res
+com.example.weather_app-jetified-window-java-1.2.0-30 /Users/aditidande/.gradle/caches/transforms-4/cef75da614fd2f083c00e6c109b1520d/transformed/jetified-window-java-1.2.0/res
+com.example.weather_app-jetified-appcompat-resources-1.1.0-31 /Users/aditidande/.gradle/caches/transforms-4/cf07a4643b065bf202480327d8b80c1f/transformed/jetified-appcompat-resources-1.1.0/res
+com.example.weather_app-jetified-lifecycle-process-2.7.0-32 /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/res
+com.example.weather_app-lifecycle-livedata-core-2.7.0-33 /Users/aditidande/.gradle/caches/transforms-4/d121a4faf942bf9b6975daa801d86df7/transformed/lifecycle-livedata-core-2.7.0/res
+com.example.weather_app-jetified-datastore-core-release-34 /Users/aditidande/.gradle/caches/transforms-4/de5a7cb10c6f2be9953320c156c2ab59/transformed/jetified-datastore-core-release/res
+com.example.weather_app-jetified-activity-ktx-1.8.1-35 /Users/aditidande/.gradle/caches/transforms-4/e19b6c9b12314b83a4884d3c276ce8ef/transformed/jetified-activity-ktx-1.8.1/res
+com.example.weather_app-core-1.16.0-36 /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/res
+com.example.weather_app-core-runtime-2.2.0-37 /Users/aditidande/.gradle/caches/transforms-4/f8640f084cb678dba1ccee187b8a6188/transformed/core-runtime-2.2.0/res
+com.example.weather_app-jetified-lifecycle-livedata-core-ktx-2.7.0-38 /Users/aditidande/.gradle/caches/transforms-4/f9c36b6accddce38de0359ce3dc9f7b4/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+com.example.weather_app-debug-39 /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/res
+com.example.weather_app-main-40 /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/res
+com.example.weather_app-pngs-41 /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/app/generated/res/pngs/debug
+com.example.weather_app-resValues-42 /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/app/generated/res/resValues/debug
+com.example.weather_app-packageDebugResources-43 /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/app/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.weather_app-packageDebugResources-44 /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/app/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.weather_app-debug-45 /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/app/intermediates/merged_res/debug/mergeDebugResources
+com.example.weather_app-debug-46 /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/geolocator_android/intermediates/packaged_res/debug/packageDebugResources
+com.example.weather_app-debug-47 /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/package_info_plus/intermediates/packaged_res/debug/packageDebugResources
+com.example.weather_app-debug-48 /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/path_provider_android/intermediates/packaged_res/debug/packageDebugResources
+com.example.weather_app-debug-49 /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/shared_preferences_android/intermediates/packaged_res/debug/packageDebugResources

@@ -1,0 +1,396 @@
+-- Merging decision tree log ---
+application
+INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:11:5-44:19
+INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml
+MERGED from [:geolocator_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/geolocator_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-13:19
+MERGED from [:geolocator_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/geolocator_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-13:19
+MERGED from [com.google.android.gms:play-services-location:21.2.0] /Users/aditidande/.gradle/caches/transforms-4/2b99d7ce1348dbb6008fe5356c0fc47a/transformed/jetified-play-services-location-21.2.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-location:21.2.0] /Users/aditidande/.gradle/caches/transforms-4/2b99d7ce1348dbb6008fe5356c0fc47a/transformed/jetified-play-services-location-21.2.0/AndroidManifest.xml:7:5-20
+MERGED from [androidx.window:window:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/AndroidManifest.xml:22:5-29:19
+MERGED from [com.google.android.gms:play-services-base:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/4eb25887692b952f3f04312e279f5d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/4eb25887692b952f3f04312e279f5d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] /Users/aditidande/.gradle/caches/transforms-4/99a69a7adee918374a1869fd0c9a4367/transformed/jetified-play-services-tasks-18.1.0/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] /Users/aditidande/.gradle/caches/transforms-4/99a69a7adee918374a1869fd0c9a4367/transformed/jetified-play-services-tasks-18.1.0/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/b8c26e87aca559dbcc0acb99ca58d2bc/transformed/jetified-play-services-basement-18.3.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/b8c26e87aca559dbcc0acb99ca58d2bc/transformed/jetified-play-services-basement-18.3.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/5db5cb60ed8f732e5b3a8ea9072b291e/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/5db5cb60ed8f732e5b3a8ea9072b291e/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/af806ea27949f6ac912eb8745c0fafc0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/af806ea27949f6ac912eb8745c0fafc0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+	android:name
+		INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml
+manifest
+ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:1:1-56:12
+MERGED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:1:1-56:12
+INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+MERGED from [:package_info_plus] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/package_info_plus/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:shared_preferences_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/shared_preferences_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:geolocator_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/geolocator_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-15:12
+MERGED from [com.google.android.gms:play-services-location:21.2.0] /Users/aditidande/.gradle/caches/transforms-4/2b99d7ce1348dbb6008fe5356c0fc47a/transformed/jetified-play-services-location-21.2.0/AndroidManifest.xml:2:1-9:12
+MERGED from [:path_provider_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/path_provider_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.preference:preference:1.2.1] /Users/aditidande/.gradle/caches/transforms-4/09848565507a548e9f658a02222d9484/transformed/preference-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/42e01164fc839d147a9846f940455edc/transformed/recyclerview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/a6af41bbedb56992adcf3b20310dc261/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/4278437df6857d729e2b259762d7bcbe/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.window:window-java:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/cef75da614fd2f083c00e6c109b1520d/transformed/jetified-window-java-1.2.0/AndroidManifest.xml:17:1-21:12
+MERGED from [com.google.android.gms:play-services-base:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/4eb25887692b952f3f04312e279f5d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] /Users/aditidande/.gradle/caches/transforms-4/99a69a7adee918374a1869fd0c9a4367/transformed/jetified-play-services-tasks-18.1.0/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/b8c26e87aca559dbcc0acb99ca58d2bc/transformed/jetified-play-services-basement-18.3.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/69b58608e672052561095b0b6191dfae/transformed/appcompat-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/aditidande/.gradle/caches/transforms-4/0fb2d9afd7779b5981cb1d039d6c46f5/transformed/jetified-fragment-ktx-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/aditidande/.gradle/caches/transforms-4/6fddd9d9720a02f321f501147754bfed/transformed/fragment-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/aditidande/.gradle/caches/transforms-4/e19b6c9b12314b83a4884d3c276ce8ef/transformed/jetified-activity-ktx-1.8.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.1] /Users/aditidande/.gradle/caches/transforms-4/786e784d7bc0c5022f09ed98341ec980/transformed/jetified-activity-1.8.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/d05dd6cb06bcd1d1c26b8320d5803fa2/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/45d9ef1c5d1d1409caaaa9fba3c7021b/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/8ee507b0f98500f11b6b793bca45868a/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/cf07a4643b065bf202480327d8b80c1f/transformed/jetified-appcompat-resources-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/65db2c2f4b12cc4e892350304c3856b6/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/6e2412b6dc79647e69beac7b524ca32b/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/4b97370bba847fcfc911e95d4dbf6a12/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/f9c36b6accddce38de0359ce3dc9f7b4/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/66de0a33d9ab2bbf6d32ee6746060414/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/a28a7fe804efd7a32dcb1544fd8e7526/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/d121a4faf942bf9b6975daa801d86df7/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/aditidande/.gradle/caches/transforms-4/6bd537ca84b48a0d8ecfe6d92574d09f/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/aditidande/.gradle/caches/transforms-4/6c23c969ae4feec104a4c0af9c4e5e74/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/17a2659aaea0f890734fa185f3454728/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/0b5f4d144a718924a37a0c76c01edfa7/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/297db3c3c6e4a38953d4cb46c313f8e2/transformed/jetified-core-ktx-1.16.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/2c2f3bce6b84e0868dd4cb651e717f4e/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/f900a18339b0ebbc913d0b6ce8ecd814/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.4.1] /Users/aditidande/.gradle/caches/transforms-4/b9160927c2b90ef52e33bda98dc4dda6/transformed/transition-1.4.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/c4bced0375682f54db448a1bd8a02def/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/a5b72414bcf0a098d1e852a59569677b/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/4bc5ce06fcacdd9aa4f7082596ed9bbe/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/7bc94f14b2aff562080bfffcf46cc76c/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/aditidande/.gradle/caches/transforms-4/0d444f907f19d0232d703b42aa822870/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/5efb80905b2a01cb3711e42be3cc26ea/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/5db5cb60ed8f732e5b3a8ea9072b291e/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/0687038f8a4587d7913a619032dd1d11/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/a4cb9ce5ac8805795ef2143a9b600ef4/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/af806ea27949f6ac912eb8745c0fafc0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/c7d26ec159942735fc2bcef8b6eb5b52/transformed/jetified-datastore-preferences-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/de5a7cb10c6f2be9953320c156c2ab59/transformed/jetified-datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/2de594ace5917d8b33a6380c633df5a2/transformed/jetified-datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/93f71c781322073b56b5b1ae4e408718/transformed/jetified-datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/aditidande/.gradle/caches/transforms-4/f8640f084cb678dba1ccee187b8a6188/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/c799a2635e1297197bdd014009ac55ba/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/009221252e1df72c5d2cf3a55477d24f/transformed/jetified-core-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/020529559f8a058b509527b51984d5bb/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/f6a7d1cab6dee3b6cbd989f4efd8b2e4/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/2848258d1c5270b5750e44e71863e280/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] /Users/aditidande/.gradle/caches/transforms-4/9b6c54a7075d09914bd54f2ce58e72dd/transformed/jetified-relinker-1.4.5/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:3:6-80
+	android:name
+		ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:3:23-77
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:4:6-82
+	android:name
+		ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:4:23-79
+uses-permission#android.permission.ACCESS_BACKGROUND_LOCATION
+ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:5:6-86
+	android:name
+		ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:5:23-83
+uses-permission#android.permission.FOREGROUND_SERVICE_LOCATION
+ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:6:6-86
+	android:name
+		ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:6:23-84
+uses-permission#android.permission.INTERNET
+ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:7:6-68
+MERGED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:7:6-68
+MERGED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:7:6-68
+	android:name
+		ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:7:23-65
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:8:6-80
+	android:name
+		ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:8:23-77
+queries
+ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:50:5-55:15
+intent#action:name:android.intent.action.PROCESS_TEXT+data:mimeType:text/plain
+ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:51:9-54:18
+action#android.intent.action.PROCESS_TEXT
+ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:52:21-70
+data
+ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:53:13-50
+	android:mimeType
+		ADDED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/main/AndroidManifest.xml:53:19-48
+uses-sdk
+INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml
+INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml
+MERGED from [:package_info_plus] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/package_info_plus/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:package_info_plus] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/package_info_plus/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/shared_preferences_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/shared_preferences_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:geolocator_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/geolocator_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:geolocator_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/geolocator_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:21.2.0] /Users/aditidande/.gradle/caches/transforms-4/2b99d7ce1348dbb6008fe5356c0fc47a/transformed/jetified-play-services-location-21.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:21.2.0] /Users/aditidande/.gradle/caches/transforms-4/2b99d7ce1348dbb6008fe5356c0fc47a/transformed/jetified-play-services-location-21.2.0/AndroidManifest.xml:5:5-44
+MERGED from [:path_provider_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/path_provider_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:path_provider_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/path_provider_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [androidx.preference:preference:1.2.1] /Users/aditidande/.gradle/caches/transforms-4/09848565507a548e9f658a02222d9484/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] /Users/aditidande/.gradle/caches/transforms-4/09848565507a548e9f658a02222d9484/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/42e01164fc839d147a9846f940455edc/transformed/recyclerview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/42e01164fc839d147a9846f940455edc/transformed/recyclerview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/a6af41bbedb56992adcf3b20310dc261/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/a6af41bbedb56992adcf3b20310dc261/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/4278437df6857d729e2b259762d7bcbe/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/4278437df6857d729e2b259762d7bcbe/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window-java:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/cef75da614fd2f083c00e6c109b1520d/transformed/jetified-window-java-1.2.0/AndroidManifest.xml:19:5-44
+MERGED from [androidx.window:window-java:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/cef75da614fd2f083c00e6c109b1520d/transformed/jetified-window-java-1.2.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.android.gms:play-services-base:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/4eb25887692b952f3f04312e279f5d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/4eb25887692b952f3f04312e279f5d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] /Users/aditidande/.gradle/caches/transforms-4/99a69a7adee918374a1869fd0c9a4367/transformed/jetified-play-services-tasks-18.1.0/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] /Users/aditidande/.gradle/caches/transforms-4/99a69a7adee918374a1869fd0c9a4367/transformed/jetified-play-services-tasks-18.1.0/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/b8c26e87aca559dbcc0acb99ca58d2bc/transformed/jetified-play-services-basement-18.3.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/b8c26e87aca559dbcc0acb99ca58d2bc/transformed/jetified-play-services-basement-18.3.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/69b58608e672052561095b0b6191dfae/transformed/appcompat-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/69b58608e672052561095b0b6191dfae/transformed/appcompat-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/aditidande/.gradle/caches/transforms-4/0fb2d9afd7779b5981cb1d039d6c46f5/transformed/jetified-fragment-ktx-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/aditidande/.gradle/caches/transforms-4/0fb2d9afd7779b5981cb1d039d6c46f5/transformed/jetified-fragment-ktx-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/aditidande/.gradle/caches/transforms-4/6fddd9d9720a02f321f501147754bfed/transformed/fragment-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/aditidande/.gradle/caches/transforms-4/6fddd9d9720a02f321f501147754bfed/transformed/fragment-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/aditidande/.gradle/caches/transforms-4/e19b6c9b12314b83a4884d3c276ce8ef/transformed/jetified-activity-ktx-1.8.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/aditidande/.gradle/caches/transforms-4/e19b6c9b12314b83a4884d3c276ce8ef/transformed/jetified-activity-ktx-1.8.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.1] /Users/aditidande/.gradle/caches/transforms-4/786e784d7bc0c5022f09ed98341ec980/transformed/jetified-activity-1.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.1] /Users/aditidande/.gradle/caches/transforms-4/786e784d7bc0c5022f09ed98341ec980/transformed/jetified-activity-1.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/d05dd6cb06bcd1d1c26b8320d5803fa2/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/d05dd6cb06bcd1d1c26b8320d5803fa2/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/45d9ef1c5d1d1409caaaa9fba3c7021b/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/45d9ef1c5d1d1409caaaa9fba3c7021b/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/8ee507b0f98500f11b6b793bca45868a/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/8ee507b0f98500f11b6b793bca45868a/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/cf07a4643b065bf202480327d8b80c1f/transformed/jetified-appcompat-resources-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/cf07a4643b065bf202480327d8b80c1f/transformed/jetified-appcompat-resources-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/65db2c2f4b12cc4e892350304c3856b6/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/65db2c2f4b12cc4e892350304c3856b6/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/6e2412b6dc79647e69beac7b524ca32b/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/6e2412b6dc79647e69beac7b524ca32b/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/4b97370bba847fcfc911e95d4dbf6a12/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/4b97370bba847fcfc911e95d4dbf6a12/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/f9c36b6accddce38de0359ce3dc9f7b4/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/f9c36b6accddce38de0359ce3dc9f7b4/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/66de0a33d9ab2bbf6d32ee6746060414/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/66de0a33d9ab2bbf6d32ee6746060414/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/a28a7fe804efd7a32dcb1544fd8e7526/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/a28a7fe804efd7a32dcb1544fd8e7526/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/d121a4faf942bf9b6975daa801d86df7/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/d121a4faf942bf9b6975daa801d86df7/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/aditidande/.gradle/caches/transforms-4/6bd537ca84b48a0d8ecfe6d92574d09f/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/aditidande/.gradle/caches/transforms-4/6bd537ca84b48a0d8ecfe6d92574d09f/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/aditidande/.gradle/caches/transforms-4/6c23c969ae4feec104a4c0af9c4e5e74/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/aditidande/.gradle/caches/transforms-4/6c23c969ae4feec104a4c0af9c4e5e74/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/17a2659aaea0f890734fa185f3454728/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/17a2659aaea0f890734fa185f3454728/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/0b5f4d144a718924a37a0c76c01edfa7/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/0b5f4d144a718924a37a0c76c01edfa7/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/297db3c3c6e4a38953d4cb46c313f8e2/transformed/jetified-core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/297db3c3c6e4a38953d4cb46c313f8e2/transformed/jetified-core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/2c2f3bce6b84e0868dd4cb651e717f4e/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/2c2f3bce6b84e0868dd4cb651e717f4e/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/f900a18339b0ebbc913d0b6ce8ecd814/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/f900a18339b0ebbc913d0b6ce8ecd814/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/aditidande/.gradle/caches/transforms-4/b9160927c2b90ef52e33bda98dc4dda6/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/aditidande/.gradle/caches/transforms-4/b9160927c2b90ef52e33bda98dc4dda6/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/c4bced0375682f54db448a1bd8a02def/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/c4bced0375682f54db448a1bd8a02def/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/a5b72414bcf0a098d1e852a59569677b/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/aditidande/.gradle/caches/transforms-4/a5b72414bcf0a098d1e852a59569677b/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/4bc5ce06fcacdd9aa4f7082596ed9bbe/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/4bc5ce06fcacdd9aa4f7082596ed9bbe/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/7bc94f14b2aff562080bfffcf46cc76c/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/7bc94f14b2aff562080bfffcf46cc76c/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/aditidande/.gradle/caches/transforms-4/0d444f907f19d0232d703b42aa822870/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/aditidande/.gradle/caches/transforms-4/0d444f907f19d0232d703b42aa822870/transformed/jetified-annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/5efb80905b2a01cb3711e42be3cc26ea/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/5efb80905b2a01cb3711e42be3cc26ea/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/5db5cb60ed8f732e5b3a8ea9072b291e/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/5db5cb60ed8f732e5b3a8ea9072b291e/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/0687038f8a4587d7913a619032dd1d11/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/0687038f8a4587d7913a619032dd1d11/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/a4cb9ce5ac8805795ef2143a9b600ef4/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/a4cb9ce5ac8805795ef2143a9b600ef4/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/af806ea27949f6ac912eb8745c0fafc0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/af806ea27949f6ac912eb8745c0fafc0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/c7d26ec159942735fc2bcef8b6eb5b52/transformed/jetified-datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/c7d26ec159942735fc2bcef8b6eb5b52/transformed/jetified-datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/de5a7cb10c6f2be9953320c156c2ab59/transformed/jetified-datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/de5a7cb10c6f2be9953320c156c2ab59/transformed/jetified-datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/2de594ace5917d8b33a6380c633df5a2/transformed/jetified-datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/2de594ace5917d8b33a6380c633df5a2/transformed/jetified-datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/93f71c781322073b56b5b1ae4e408718/transformed/jetified-datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/aditidande/.gradle/caches/transforms-4/93f71c781322073b56b5b1ae4e408718/transformed/jetified-datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/aditidande/.gradle/caches/transforms-4/f8640f084cb678dba1ccee187b8a6188/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/aditidande/.gradle/caches/transforms-4/f8640f084cb678dba1ccee187b8a6188/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/c799a2635e1297197bdd014009ac55ba/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/c799a2635e1297197bdd014009ac55ba/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/009221252e1df72c5d2cf3a55477d24f/transformed/jetified-core-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/009221252e1df72c5d2cf3a55477d24f/transformed/jetified-core-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/020529559f8a058b509527b51984d5bb/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/020529559f8a058b509527b51984d5bb/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/f6a7d1cab6dee3b6cbd989f4efd8b2e4/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/f6a7d1cab6dee3b6cbd989f4efd8b2e4/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/2848258d1c5270b5750e44e71863e280/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/aditidande/.gradle/caches/transforms-4/2848258d1c5270b5750e44e71863e280/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] /Users/aditidande/.gradle/caches/transforms-4/9b6c54a7075d09914bd54f2ce58e72dd/transformed/jetified-relinker-1.4.5/AndroidManifest.xml:5:5-43
+MERGED from [com.getkeepsafe.relinker:relinker:1.4.5] /Users/aditidande/.gradle/caches/transforms-4/9b6c54a7075d09914bd54f2ce58e72dd/transformed/jetified-relinker-1.4.5/AndroidManifest.xml:5:5-43
+	android:targetSdkVersion
+		INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/android/app/src/debug/AndroidManifest.xml
+service#com.baseflow.geolocator.GeolocatorLocationService
+ADDED from [:geolocator_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/geolocator_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:9-12:56
+	android:enabled
+		ADDED from [:geolocator_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/geolocator_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:13-35
+	android:exported
+		ADDED from [:geolocator_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/geolocator_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:13-37
+	android:foregroundServiceType
+		ADDED from [:geolocator_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/geolocator_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:13-53
+	android:name
+		ADDED from [:geolocator_android] /Users/aditidande/Documents/Flutter Projects/Weather App/weather_app/build/geolocator_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:13-77
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] /Users/aditidande/.gradle/caches/transforms-4/12e6e874ad80aaafa5dd233771c43f08/transformed/jetified-window-1.2.0/AndroidManifest.xml:27:13-51
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/4eb25887692b952f3f04312e279f5d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/4eb25887692b952f3f04312e279f5d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/4eb25887692b952f3f04312e279f5d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/4eb25887692b952f3f04312e279f5d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/b8c26e87aca559dbcc0acb99ca58d2bc/transformed/jetified-play-services-basement-18.3.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/b8c26e87aca559dbcc0acb99ca58d2bc/transformed/jetified-play-services-basement-18.3.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] /Users/aditidande/.gradle/caches/transforms-4/b8c26e87aca559dbcc0acb99ca58d2bc/transformed/jetified-play-services-basement-18.3.0/AndroidManifest.xml:22:13-58
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/5db5cb60ed8f732e5b3a8ea9072b291e/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/aditidande/.gradle/caches/transforms-4/5db5cb60ed8f732e5b3a8ea9072b291e/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/aditidande/.gradle/caches/transforms-4/cf9ae6d9ab3da42929f866a9637994de/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+permission#com.example.weather_app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.weather_app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /Users/aditidande/.gradle/caches/transforms-4/ea3ca618ba798e82a969c80b0a08c2a7/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/aditidande/.gradle/caches/transforms-4/49772a42b0f44176183989c3b89f8b80/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
